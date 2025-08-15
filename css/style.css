@@ -1,0 +1,52 @@
+body {
+  background: linear-gradient(to right, #6F6F7F, #222);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.keys {
+  display: flex;
+  gap: 20px;
+}
+
+.key {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.07s ease, box-shadow 0.07s ease;
+}
+
+.key .sound {
+  font-size: 14px;
+  font-weight: normal;
+  color: #ffb100;
+  margin-top: 4px;
+}
+
+.key:nth-child(1) { background: #3F334D; } /* A - clap */
+.key:nth-child(2) { background: #4B3F57; } /* S - hihat */
+.key:nth-child(3) { background: #574B60; color: black; } /* D - kick */
+.key:nth-child(4) { background: #6A6879; color: black; } /* F - openhat */
+.key:nth-child(5) { background: #747685; color: black; } /* G - boom */
+.key:nth-child(6) { background: #7D8491; } /* H - ride */
+.key:nth-child(7) { background: #C0C5C1; } /* J - snare */
+.key:nth-child(8) { background: #C6CBC3; } /* K - tom */
+.key:nth-child(9) { background: #DBE1CA; color: black; } /* L - tink */
+
+.key:active,
+.key.playing {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px rgba(255,255,255,0.6);
+}
